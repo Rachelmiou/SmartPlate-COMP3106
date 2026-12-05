@@ -1,0 +1,38 @@
+{
+  "chicken": [
+    {
+      "quantity": 2,
+      "expiry": "2026-12-02"
+    }
+  ],
+  "rice": [
+    {
+      "quantity": 5,
+      "expiry": "2027-01-15"
+    }
+  ],
+  "broccoli": [
+    {
+      "quantity": 2,
+      "expiry": "2026-12-03"
+    }
+  ],
+  "egg": [
+    {
+      "quantity": 6,
+      "expiry": "2026-12-10"
+    }
+  ],
+  "carrot": [
+    {
+      "quantity": 3,
+      "expiry": "2026-12-08"
+    }
+  ],
+  "tomato": [
+    {
+      "quantity": 4,
+      "expiry": "2026-12-05"
+    }
+  ]
+}

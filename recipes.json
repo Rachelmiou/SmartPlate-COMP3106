@@ -1,0 +1,517 @@
+[
+  {
+    "name": "Chicken Rice Bowl",
+    "ingredients": {
+      "chicken": 1,
+      "rice": 1,
+      "broccoli": 1
+    },
+    "cooking_time": 25,
+    "dietary_tags": [
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Vegetable Pasta",
+    "ingredients": {
+      "pasta": 1,
+      "tomato": 2,
+      "spinach": 1
+    },
+    "cooking_time": 20,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ]
+  },
+  {
+    "name": "Egg Fried Rice",
+    "ingredients": {
+      "egg": 2,
+      "rice": 1,
+      "carrot": 1
+    },
+    "cooking_time": 15,
+    "dietary_tags": [
+      "vegetarian",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Chicken Stir Fry",
+    "ingredients": {
+      "chicken": 1,
+      "broccoli": 1,
+      "carrot": 1,
+      "rice": 1
+    },
+    "cooking_time": 25,
+    "dietary_tags": [
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Bean Burrito Bowl",
+    "ingredients": {
+      "black_beans": 1,
+      "rice": 1,
+      "tomato": 1,
+      "avocado": 1
+    },
+    "cooking_time": 20,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Chickpea Curry",
+    "ingredients": {
+      "chickpeas": 1,
+      "tomato": 1,
+      "spinach": 1,
+      "rice": 1
+    },
+    "cooking_time": 30,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Chicken Wrap",
+    "ingredients": {
+      "chicken": 1,
+      "tortilla": 2,
+      "lettuce": 1,
+      "tomato": 1
+    },
+    "cooking_time": 15,
+    "dietary_tags": []
+  },
+  {
+    "name": "Tomato Omelette",
+    "ingredients": {
+      "egg": 2,
+      "tomato": 1,
+      "cheese": 1
+    },
+    "cooking_time": 15,
+    "dietary_tags": [
+      "vegetarian",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Tuna Pasta",
+    "ingredients": {
+      "tuna": 1,
+      "pasta": 1,
+      "spinach": 1
+    },
+    "cooking_time": 20,
+    "dietary_tags": []
+  },
+  {
+    "name": "Broccoli Potato Bake",
+    "ingredients": {
+      "broccoli": 1,
+      "potato": 2,
+      "cheese": 1
+    },
+    "cooking_time": 35,
+    "dietary_tags": [
+      "vegetarian",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Lentil Soup",
+    "ingredients": {
+      "lentils": 1,
+      "carrot": 1,
+      "onion": 1,
+      "tomato": 1
+    },
+    "cooking_time": 35,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Chicken Potato Skillet",
+    "ingredients": {
+      "chicken": 1,
+      "potato": 2,
+      "onion": 1
+    },
+    "cooking_time": 30,
+    "dietary_tags": [
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Black Bean Tacos",
+    "ingredients": {
+      "black_beans": 1,
+      "tortilla": 2,
+      "lettuce": 1,
+      "tomato": 1
+    },
+    "cooking_time": 20,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ]
+  },
+  {
+    "name": "Spinach Scramble",
+    "ingredients": {
+      "egg": 2,
+      "spinach": 1,
+      "onion": 1
+    },
+    "cooking_time": 10,
+    "dietary_tags": [
+      "vegetarian",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Mushroom Rice",
+    "ingredients": {
+      "mushroom": 1,
+      "rice": 1,
+      "onion": 1
+    },
+    "cooking_time": 25,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Salmon Rice Plate",
+    "ingredients": {
+      "salmon": 1,
+      "rice": 1,
+      "broccoli": 1
+    },
+    "cooking_time": 30,
+    "dietary_tags": [
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Chickpea Salad",
+    "ingredients": {
+      "chickpeas": 1,
+      "lettuce": 1,
+      "cucumber": 1,
+      "tomato": 1
+    },
+    "cooking_time": 15,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Cheese Quesadilla",
+    "ingredients": {
+      "tortilla": 2,
+      "cheese": 1,
+      "tomato": 1
+    },
+    "cooking_time": 15,
+    "dietary_tags": [
+      "vegetarian"
+    ]
+  },
+  {
+    "name": "Chicken Tomato Pasta",
+    "ingredients": {
+      "chicken": 1,
+      "pasta": 1,
+      "tomato": 2
+    },
+    "cooking_time": 30,
+    "dietary_tags": []
+  },
+  {
+    "name": "Vegetable Fried Rice",
+    "ingredients": {
+      "rice": 1,
+      "carrot": 1,
+      "peas": 1,
+      "onion": 1
+    },
+    "cooking_time": 20,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Potato Egg Hash",
+    "ingredients": {
+      "potato": 2,
+      "egg": 2,
+      "onion": 1
+    },
+    "cooking_time": 25,
+    "dietary_tags": [
+      "vegetarian",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Tuna Sandwich",
+    "ingredients": {
+      "tuna": 1,
+      "bread": 2,
+      "lettuce": 1
+    },
+    "cooking_time": 10,
+    "dietary_tags": []
+  },
+  {
+    "name": "Turkey Sandwich",
+    "ingredients": {
+      "turkey": 1,
+      "bread": 2,
+      "lettuce": 1,
+      "tomato": 1
+    },
+    "cooking_time": 10,
+    "dietary_tags": []
+  },
+  {
+    "name": "Lentil Rice Bowl",
+    "ingredients": {
+      "lentils": 1,
+      "rice": 1,
+      "carrot": 1
+    },
+    "cooking_time": 30,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Roasted Vegetable Bowl",
+    "ingredients": {
+      "potato": 1,
+      "broccoli": 1,
+      "carrot": 1,
+      "chickpeas": 1
+    },
+    "cooking_time": 35,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Spinach Cheese Pasta",
+    "ingredients": {
+      "pasta": 1,
+      "spinach": 1,
+      "cheese": 1
+    },
+    "cooking_time": 20,
+    "dietary_tags": [
+      "vegetarian"
+    ]
+  },
+  {
+    "name": "Chicken Vegetable Soup",
+    "ingredients": {
+      "chicken": 1,
+      "carrot": 1,
+      "onion": 1,
+      "potato": 1
+    },
+    "cooking_time": 35,
+    "dietary_tags": [
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Salmon Potato Plate",
+    "ingredients": {
+      "salmon": 1,
+      "potato": 2,
+      "spinach": 1
+    },
+    "cooking_time": 30,
+    "dietary_tags": [
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Avocado Egg Toast",
+    "ingredients": {
+      "avocado": 1,
+      "egg": 2,
+      "bread": 2
+    },
+    "cooking_time": 15,
+    "dietary_tags": [
+      "vegetarian"
+    ]
+  },
+  {
+    "name": "Tomato Bean Stew",
+    "ingredients": {
+      "black_beans": 1,
+      "tomato": 2,
+      "onion": 1
+    },
+    "cooking_time": 25,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Mushroom Omelette",
+    "ingredients": {
+      "mushroom": 1,
+      "egg": 2,
+      "cheese": 1
+    },
+    "cooking_time": 15,
+    "dietary_tags": [
+      "vegetarian",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Turkey Rice Bowl",
+    "ingredients": {
+      "turkey": 1,
+      "rice": 1,
+      "peas": 1
+    },
+    "cooking_time": 25,
+    "dietary_tags": [
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Vegetable Couscous",
+    "ingredients": {
+      "couscous": 1,
+      "carrot": 1,
+      "chickpeas": 1,
+      "tomato": 1
+    },
+    "cooking_time": 20,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ]
+  },
+  {
+    "name": "Tuna Potato Salad",
+    "ingredients": {
+      "tuna": 1,
+      "potato": 2,
+      "cucumber": 1
+    },
+    "cooking_time": 25,
+    "dietary_tags": [
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Pea Egg Rice",
+    "ingredients": {
+      "peas": 1,
+      "egg": 2,
+      "rice": 1
+    },
+    "cooking_time": 15,
+    "dietary_tags": [
+      "vegetarian",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Chicken Chickpea Bowl",
+    "ingredients": {
+      "chicken": 1,
+      "chickpeas": 1,
+      "spinach": 1
+    },
+    "cooking_time": 25,
+    "dietary_tags": [
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Mushroom Tomato Pasta",
+    "ingredients": {
+      "mushroom": 1,
+      "pasta": 1,
+      "tomato": 2
+    },
+    "cooking_time": 25,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ]
+  },
+  {
+    "name": "Black Bean Stuffed Potato",
+    "ingredients": {
+      "black_beans": 1,
+      "potato": 2,
+      "tomato": 1
+    },
+    "cooking_time": 30,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan",
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Turkey Lettuce Wraps",
+    "ingredients": {
+      "turkey": 1,
+      "lettuce": 2,
+      "carrot": 1
+    },
+    "cooking_time": 20,
+    "dietary_tags": [
+      "gluten_free"
+    ]
+  },
+  {
+    "name": "Cucumber Chickpea Wrap",
+    "ingredients": {
+      "chickpeas": 1,
+      "cucumber": 1,
+      "tortilla": 2,
+      "lettuce": 1
+    },
+    "cooking_time": 15,
+    "dietary_tags": [
+      "vegetarian",
+      "vegan"
+    ]
+  }
+]
