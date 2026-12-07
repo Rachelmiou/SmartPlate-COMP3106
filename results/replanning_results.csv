@@ -1,0 +1,16 @@
+scenario_id,removed_ingredient,greedy_replan_cost,branch_replan_cost,greedy_changed_meals,branch_changed_meals,branch_optimality_proven,branch_states,branch_runtime_s
+R12_01,avocado,35.5,35.5,0,0,True,318,0.003068
+R12_02,carrot,35.75,35.75,0,0,True,70,0.00171
+R12_03,egg,27.75,27.75,0,0,True,117,0.001227
+R12_04,egg,26.75,26.75,0,0,True,120,0.00132
+R12_05,tomato,33.0,33.0,0,0,True,140,0.001638
+R12_06,spinach,25.25,25.25,0,0,True,384,0.005454
+R12_07,onion,32.0,32.0,0,0,False,10000,0.18155
+R12_08,spinach,33.5,33.5,0,0,True,96,0.002479
+R12_09,cheese,34.0,34.0,0,0,True,816,0.00849
+R12_10,rice,23.75,23.75,0,0,True,60,0.000621
+R12_11,black_beans,26.5,26.5,0,0,True,235,0.002978
+R12_12,chicken,29.5,29.5,0,0,True,840,0.013141
+R12_13,egg,27.5,27.5,0,0,True,168,0.002724
+R12_14,lettuce,15.0,15.0,0,0,True,120,0.002937
+R12_15,egg,60.0,60.0,0,0,True,1368,0.02392

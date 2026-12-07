@@ -1,0 +1,5 @@
+recipe_pool_size,scenarios,avg_greedy_cost,avg_branch_cost,avg_cost_improvement_pct,avg_greedy_runtime_ms,avg_branch_runtime_ms,avg_greedy_states,avg_branch_states,optimality_proven_count,search_limit_count
+6,15,34.367,32.983,4.03,0.47,11.38,23,729.5,15,0
+12,15,31.733,31.25,1.52,0.54,23.21,30.3,1659,14,1
+24,15,37.817,36.133,4.45,1.22,121.56,69,8654.6,3,12
+40,15,38.017,36.717,3.42,2.94,146.35,152.3,9917.3,1,14
